@@ -1,0 +1,50 @@
+# =============== Unity 生成的快取與目錄 ===============
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Uu]serSettings/
+
+# =============== Asset Store 快取 ===============
+[Aa]sset[Ss]tore/
+[Aa]sset[Ss]toreV3/
+
+# =============== 專案自動生成的檔案 ===============
+Library/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =============== 系統或 IDE 產生檔案 ===============
+[Dd]esktop.ini
+[Tt]humbs.db
+.DS_Store
+.vs/
+.vscode/
+.gradle/
+
+# =============== 崩潰日誌與效能分析 ===============
+sysinfo.txt
+*.stackdump
+
+# =============== CrashPad (Unity 崩潰回報) ===============
+CrashDmp_*
+
+Assets/ThirdParty/uLipSync/Samples
+Assets/StreamingAssets
+Assets/Model

@@ -1,0 +1,26 @@
+{
+    "name": "ChatdollKit",
+    "rootNamespace": "",
+    "references": [
+        "UniTask",
+        "uLipSync.Runtime",
+        "com.whisper.unity",
+        "Eitan.SherpaONNXUnity",
+        "GUID:04376767bc1f3b428aefa3d20743e819"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.endel.nativewebsocket",
+            "expression": "",
+            "define": "NATIVEWEBSOCKET"
+        }
+    ],
+    "noEngineReferences": false
+}
